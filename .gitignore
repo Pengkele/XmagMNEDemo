@@ -1,0 +1,22 @@
+# Local recordings, anatomy, intermediate files and scans
+/data/
+*.fif
+*.fif.gz
+*.stc
+*.mat
+*.h5
+*.npz
+*.npy
+*.nii
+*.nii.gz
+*.mgz
+*.stl
+*alignment*.png
+
+# Local development files
+.idea/
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+.env
+.venv/
